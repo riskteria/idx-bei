@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29 14:27:55",
+  "fetchedAt": "2026-11-29 20:03:57",
   "totalTickers": 87,
   "successCount": 87,
   "failCount": 0,
@@ -128,10 +128,10 @@
       "ticker": "BBCA",
       "yahooTicker": "BBCA.JK",
       "date": "2026-11-27",
-      "open": 5925.0,
-      "high": 6000.0,
-      "low": 5875.0,
-      "close": 6000.0,
+      "open": 5890.44,
+      "high": 5965.0,
+      "low": 5840.73,
+      "close": 5965.0,
       "volume": 129298200
     },
     "BBNI": {
