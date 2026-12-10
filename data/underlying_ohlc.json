@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10 02:36:05",
+  "fetchedAt": "2026-12-10 21:06:04",
   "totalTickers": 87,
   "successCount": 87,
   "failCount": 0,
@@ -8,871 +8,871 @@
       "ticker": "AADI",
       "yahooTicker": "AADI.JK",
       "date": "2026-12-10",
-      "open": 9100.0,
-      "high": 9275.0,
-      "low": 9100.0,
-      "close": 9200.0,
-      "volume": 1399800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 13913500
     },
     "ACES": {
       "ticker": "ACES",
       "yahooTicker": "ACES.JK",
       "date": "2026-12-10",
-      "open": 352.0,
-      "high": 352.0,
-      "low": 348.0,
-      "close": 348.0,
-      "volume": 302700
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 12037300
     },
     "ADMR": {
       "ticker": "ADMR",
       "yahooTicker": "ADMR.JK",
       "date": "2026-12-10",
-      "open": 1140.0,
-      "high": 1155.0,
-      "low": 1125.0,
-      "close": 1135.0,
-      "volume": 4132900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 20663700
     },
     "ADRO": {
       "ticker": "ADRO",
       "yahooTicker": "ADRO.JK",
       "date": "2026-12-10",
-      "open": 2330.0,
-      "high": 2390.0,
-      "low": 2330.0,
-      "close": 2380.0,
-      "volume": 16638000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 42041900
     },
     "AKRA": {
       "ticker": "AKRA",
       "yahooTicker": "AKRA.JK",
       "date": "2026-12-10",
-      "open": 1235.0,
-      "high": 1270.0,
-      "low": 1235.0,
-      "close": 1250.0,
-      "volume": 2849600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 17096500
     },
     "AMMN": {
       "ticker": "AMMN",
       "yahooTicker": "AMMN.JK",
       "date": "2026-12-10",
-      "open": 3770.0,
-      "high": 3830.0,
-      "low": 3750.0,
-      "close": 3770.0,
-      "volume": 7660400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 39762200
     },
     "AMRT": {
       "ticker": "AMRT",
       "yahooTicker": "AMRT.JK",
       "date": "2026-12-10",
-      "open": 1035.0,
-      "high": 1040.0,
-      "low": 1020.0,
-      "close": 1040.0,
-      "volume": 2547400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 11784500
     },
     "ANTM": {
       "ticker": "ANTM",
       "yahooTicker": "ANTM.JK",
       "date": "2026-12-10",
-      "open": 2760.0,
-      "high": 2790.0,
-      "low": 2750.0,
-      "close": 2760.0,
-      "volume": 5917600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 31714700
     },
     "ARTO": {
       "ticker": "ARTO",
       "yahooTicker": "ARTO.JK",
       "date": "2026-12-10",
-      "open": 520.0,
-      "high": 530.0,
-      "low": 515.0,
-      "close": 520.0,
-      "volume": 405500
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 17216500
     },
     "ASII": {
       "ticker": "ASII",
       "yahooTicker": "ASII.JK",
       "date": "2026-12-10",
-      "open": 5525.0,
-      "high": 5600.0,
-      "low": 5525.0,
-      "close": 5575.0,
-      "volume": 1972400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 30009700
     },
     "AUTO": {
       "ticker": "AUTO",
       "yahooTicker": "AUTO.JK",
       "date": "2026-12-10",
-      "open": 2800.0,
-      "high": 2890.0,
-      "low": 2800.0,
-      "close": 2860.0,
-      "volume": 146300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 1940400
     },
     "AVIA": {
       "ticker": "AVIA",
       "yahooTicker": "AVIA.JK",
       "date": "2026-12-10",
-      "open": 338.0,
-      "high": 338.0,
-      "low": 336.0,
-      "close": 338.0,
-      "volume": 890600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 7352800
     },
     "BBCA": {
       "ticker": "BBCA",
       "yahooTicker": "BBCA.JK",
       "date": "2026-12-10",
-      "open": 5875.0,
-      "high": 5975.0,
-      "low": 5875.0,
-      "close": 5925.0,
-      "volume": 12974900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 93600300
     },
     "BBNI": {
       "ticker": "BBNI",
       "yahooTicker": "BBNI.JK",
       "date": "2026-12-10",
-      "open": 3550.0,
-      "high": 3570.0,
-      "low": 3520.0,
-      "close": 3520.0,
-      "volume": 1198400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 12105000
     },
     "BBRI": {
       "ticker": "BBRI",
       "yahooTicker": "BBRI.JK",
       "date": "2026-12-10",
-      "open": 3000.0,
-      "high": 3030.0,
-      "low": 2990.0,
-      "close": 3000.0,
-      "volume": 12173100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 106919500
     },
     "BBTN": {
       "ticker": "BBTN",
       "yahooTicker": "BBTN.JK",
       "date": "2026-12-10",
-      "open": 950.0,
-      "high": 970.0,
-      "low": 950.0,
-      "close": 960.0,
-      "volume": 606200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 4081400
     },
     "BFIN": {
       "ticker": "BFIN",
       "yahooTicker": "BFIN.JK",
       "date": "2026-12-10",
-      "open": 760.0,
-      "high": 775.0,
-      "low": 760.0,
-      "close": 765.0,
-      "volume": 1160400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 3182100
     },
     "BKSL": {
       "ticker": "BKSL",
       "yahooTicker": "BKSL.JK",
       "date": "2026-12-10",
-      "open": 40.0,
-      "high": 40.0,
-      "low": 38.0,
-      "close": 39.0,
-      "volume": 10651300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 51541100
     },
     "BMRI": {
       "ticker": "BMRI",
       "yahooTicker": "BMRI.JK",
       "date": "2026-12-10",
-      "open": 3900.0,
-      "high": 3920.0,
-      "low": 3870.0,
-      "close": 3870.0,
-      "volume": 30018600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 120313500
     },
     "BREN": {
       "ticker": "BREN",
       "yahooTicker": "BREN.JK",
       "date": "2026-12-10",
-      "open": 2730.0,
-      "high": 2780.0,
-      "low": 2700.0,
-      "close": 2740.0,
-      "volume": 2443800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 38507100
     },
     "BRMS": {
       "ticker": "BRMS",
       "yahooTicker": "BRMS.JK",
       "date": "2026-12-10",
-      "open": 286.0,
-      "high": 292.0,
-      "low": 282.0,
-      "close": 284.0,
-      "volume": 107849100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 510637400
     },
     "BRPT": {
       "ticker": "BRPT",
       "yahooTicker": "BRPT.JK",
       "date": "2026-12-10",
-      "open": 650.0,
-      "high": 660.0,
-      "low": 640.0,
-      "close": 645.0,
-      "volume": 56140400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 183991500
     },
     "BSDE": {
       "ticker": "BSDE",
       "yahooTicker": "BSDE.JK",
       "date": "2026-12-10",
-      "open": 402.0,
-      "high": 406.0,
-      "low": 400.0,
-      "close": 402.0,
-      "volume": 867200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 10223200
     },
     "BTPS": {
       "ticker": "BTPS",
       "yahooTicker": "BTPS.JK",
       "date": "2026-12-10",
-      "open": 1105.0,
-      "high": 1115.0,
-      "low": 1105.0,
-      "close": 1115.0,
-      "volume": 58900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 2752600
     },
     "BUKA": {
       "ticker": "BUKA",
       "yahooTicker": "BUKA.JK",
       "date": "2026-12-10",
-      "open": 106.0,
-      "high": 107.0,
-      "low": 106.0,
-      "close": 107.0,
-      "volume": 233200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 30598900
     },
     "BUMI": {
       "ticker": "BUMI",
       "yahooTicker": "BUMI.JK",
       "date": "2026-12-10",
-      "open": 140.0,
-      "high": 143.0,
-      "low": 139.0,
-      "close": 140.0,
-      "volume": 383425000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 1783637200
     },
     "CBDK": {
       "ticker": "CBDK",
       "yahooTicker": "CBDK.JK",
       "date": "2026-12-10",
-      "open": 2320.0,
-      "high": 2320.0,
-      "low": 2250.0,
-      "close": 2250.0,
-      "volume": 62600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 607000
     },
     "CMRY": {
       "ticker": "CMRY",
       "yahooTicker": "CMRY.JK",
       "date": "2026-12-10",
-      "open": 4400.0,
-      "high": 4400.0,
-      "low": 4360.0,
-      "close": 4380.0,
-      "volume": 56000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 564700
     },
     "CPIN": {
       "ticker": "CPIN",
       "yahooTicker": "CPIN.JK",
       "date": "2026-12-10",
-      "open": 2280.0,
-      "high": 2300.0,
-      "low": 2280.0,
-      "close": 2280.0,
-      "volume": 430200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 10512100
     },
     "CTRA": {
       "ticker": "CTRA",
       "yahooTicker": "CTRA.JK",
       "date": "2026-12-10",
-      "open": 456.0,
-      "high": 460.0,
-      "low": 454.0,
-      "close": 454.0,
-      "volume": 3042100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 16693500
     },
     "CUAN": {
       "ticker": "CUAN",
       "yahooTicker": "CUAN.JK",
       "date": "2026-12-10",
-      "open": 348.0,
-      "high": 356.0,
-      "low": 346.0,
-      "close": 348.0,
-      "volume": 14516800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 68402000
     },
     "DEWA": {
       "ticker": "DEWA",
       "yahooTicker": "DEWA.JK",
       "date": "2026-12-10",
-      "open": 264.0,
-      "high": 276.0,
-      "low": 264.0,
-      "close": 270.0,
-      "volume": 213073000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 767134300
     },
     "DSNG": {
       "ticker": "DSNG",
       "yahooTicker": "DSNG.JK",
       "date": "2026-12-10",
-      "open": 1345.0,
-      "high": 1350.0,
-      "low": 1330.0,
-      "close": 1345.0,
-      "volume": 52100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 548700
     },
     "DSSA": {
       "ticker": "DSSA",
       "yahooTicker": "DSSA.JK",
       "date": "2026-12-10",
-      "open": 565.0,
-      "high": 570.0,
-      "low": 560.0,
-      "close": 565.0,
-      "volume": 2005900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 16097000
     },
     "ELSA": {
       "ticker": "ELSA",
       "yahooTicker": "ELSA.JK",
       "date": "2026-12-10",
-      "open": 600.0,
-      "high": 610.0,
-      "low": 600.0,
-      "close": 610.0,
-      "volume": 446000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 6592400
     },
     "EMTK": {
       "ticker": "EMTK",
       "yahooTicker": "EMTK.JK",
       "date": "2026-12-10",
-      "open": 258.0,
-      "high": 258.0,
-      "low": 254.0,
-      "close": 254.0,
-      "volume": 4691900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 27423800
     },
     "ENRG": {
       "ticker": "ENRG",
       "yahooTicker": "ENRG.JK",
       "date": "2026-12-10",
-      "open": 640.0,
-      "high": 660.0,
-      "low": 640.0,
-      "close": 645.0,
-      "volume": 16732300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 68418800
     },
     "ERAA": {
       "ticker": "ERAA",
       "yahooTicker": "ERAA.JK",
       "date": "2026-12-10",
-      "open": 510.0,
-      "high": 515.0,
-      "low": 500.0,
-      "close": 505.0,
-      "volume": 2509300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 20590300
     },
     "ESSA": {
       "ticker": "ESSA",
       "yahooTicker": "ESSA.JK",
       "date": "2026-12-10",
-      "open": 496.0,
-      "high": 500.0,
-      "low": 494.0,
-      "close": 496.0,
-      "volume": 2775600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 19833000
     },
     "EXCL": {
       "ticker": "EXCL",
       "yahooTicker": "EXCL.JK",
       "date": "2026-12-10",
-      "open": 1875.0,
-      "high": 1915.0,
-      "low": 1875.0,
-      "close": 1900.0,
-      "volume": 3640400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 14114400
     },
     "GGRM": {
       "ticker": "GGRM",
       "yahooTicker": "GGRM.JK",
       "date": "2026-12-10",
-      "open": 17775.0,
-      "high": 17900.0,
-      "low": 17475.0,
-      "close": 17500.0,
-      "volume": 147600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 703200
     },
     "GOTO": {
       "ticker": "GOTO",
       "yahooTicker": "GOTO.JK",
       "date": "2026-12-10",
-      "open": 25.0,
-      "high": 26.0,
-      "low": 25.0,
-      "close": 25.0,
-      "volume": 63599500
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 1289085700
     },
     "HEAL": {
       "ticker": "HEAL",
       "yahooTicker": "HEAL.JK",
       "date": "2026-12-10",
-      "open": 452.0,
-      "high": 480.0,
-      "low": 450.0,
-      "close": 480.0,
-      "volume": 4275100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 77062900
     },
     "HRTA": {
       "ticker": "HRTA",
       "yahooTicker": "HRTA.JK",
       "date": "2026-12-10",
-      "open": 1405.0,
-      "high": 1420.0,
-      "low": 1395.0,
-      "close": 1395.0,
-      "volume": 1659200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 8820900
     },
     "HRUM": {
       "ticker": "HRUM",
       "yahooTicker": "HRUM.JK",
       "date": "2026-12-10",
-      "open": 665.0,
-      "high": 670.0,
-      "low": 660.0,
-      "close": 660.0,
-      "volume": 390200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 11902200
     },
     "ICBP": {
       "ticker": "ICBP",
       "yahooTicker": "ICBP.JK",
       "date": "2026-12-10",
-      "open": 7200.0,
-      "high": 7200.0,
-      "low": 7125.0,
-      "close": 7175.0,
-      "volume": 328300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 3700400
     },
     "INCO": {
       "ticker": "INCO",
       "yahooTicker": "INCO.JK",
       "date": "2026-12-10",
-      "open": 3520.0,
-      "high": 3580.0,
-      "low": 3500.0,
-      "close": 3550.0,
-      "volume": 784800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 6971600
     },
     "INDF": {
       "ticker": "INDF",
       "yahooTicker": "INDF.JK",
       "date": "2026-12-10",
-      "open": 7450.0,
-      "high": 7475.0,
-      "low": 7425.0,
-      "close": 7475.0,
-      "volume": 346600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 6338400
     },
     "INDY": {
       "ticker": "INDY",
       "yahooTicker": "INDY.JK",
       "date": "2026-12-10",
-      "open": 1570.0,
-      "high": 1590.0,
-      "low": 1570.0,
-      "close": 1575.0,
-      "volume": 1314900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 9757100
     },
     "INKP": {
       "ticker": "INKP",
       "yahooTicker": "INKP.JK",
       "date": "2026-12-10",
-      "open": 6000.0,
-      "high": 6075.0,
-      "low": 6000.0,
-      "close": 6075.0,
-      "volume": 107100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 1423700
     },
     "INTP": {
       "ticker": "INTP",
       "yahooTicker": "INTP.JK",
       "date": "2026-12-10",
-      "open": 6175.0,
-      "high": 6250.0,
-      "low": 6175.0,
-      "close": 6200.0,
-      "volume": 24400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 154600
     },
     "ISAT": {
       "ticker": "ISAT",
       "yahooTicker": "ISAT.JK",
       "date": "2026-12-10",
-      "open": 1400.0,
-      "high": 1415.0,
-      "low": 1400.0,
-      "close": 1405.0,
-      "volume": 948900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 13979100
     },
     "ITMG": {
       "ticker": "ITMG",
       "yahooTicker": "ITMG.JK",
       "date": "2026-12-10",
-      "open": 24925.0,
-      "high": 24975.0,
-      "low": 24825.0,
-      "close": 24900.0,
-      "volume": 38100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 597500
     },
     "JPFA": {
       "ticker": "JPFA",
       "yahooTicker": "JPFA.JK",
       "date": "2026-12-10",
-      "open": 1380.0,
-      "high": 1390.0,
-      "low": 1375.0,
-      "close": 1375.0,
-      "volume": 1561400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 11790300
     },
     "JSMR": {
       "ticker": "JSMR",
       "yahooTicker": "JSMR.JK",
       "date": "2026-12-10",
-      "open": 2650.0,
-      "high": 2740.0,
-      "low": 2650.0,
-      "close": 2710.0,
-      "volume": 1185400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 6471500
     },
     "KIJA": {
       "ticker": "KIJA",
       "yahooTicker": "KIJA.JK",
       "date": "2026-12-10",
-      "open": 112.0,
-      "high": 112.0,
-      "low": 109.0,
-      "close": 109.0,
-      "volume": 12472600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 45965600
     },
     "KLBF": {
       "ticker": "KLBF",
       "yahooTicker": "KLBF.JK",
       "date": "2026-12-10",
-      "open": 775.0,
-      "high": 790.0,
-      "low": 770.0,
-      "close": 780.0,
-      "volume": 2365400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 17320500
     },
     "KPIG": {
       "ticker": "KPIG",
       "yahooTicker": "KPIG.JK",
       "date": "2026-12-10",
-      "open": 26.0,
-      "high": 27.0,
-      "low": 25.0,
-      "close": 27.0,
-      "volume": 3248000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 22255700
     },
     "LSIP": {
       "ticker": "LSIP",
       "yahooTicker": "LSIP.JK",
       "date": "2026-12-10",
-      "open": 1505.0,
-      "high": 1510.0,
-      "low": 1495.0,
-      "close": 1500.0,
-      "volume": 516000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 2384000
     },
     "MAPA": {
       "ticker": "MAPA",
       "yahooTicker": "MAPA.JK",
       "date": "2026-12-10",
-      "open": 605.0,
-      "high": 620.0,
-      "low": 605.0,
-      "close": 615.0,
-      "volume": 329100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 5627600
     },
     "MAPI": {
       "ticker": "MAPI",
       "yahooTicker": "MAPI.JK",
       "date": "2026-12-10",
-      "open": 1010.0,
-      "high": 1030.0,
-      "low": 1005.0,
-      "close": 1025.0,
-      "volume": 674600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 5195400
     },
     "MBMA": {
       "ticker": "MBMA",
       "yahooTicker": "MBMA.JK",
       "date": "2026-12-10",
-      "open": 398.0,
-      "high": 398.0,
-      "low": 386.0,
-      "close": 388.0,
-      "volume": 25794300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 89075600
     },
     "MDKA": {
       "ticker": "MDKA",
       "yahooTicker": "MDKA.JK",
       "date": "2026-12-10",
-      "open": 2020.0,
-      "high": 2030.0,
-      "low": 1995.0,
-      "close": 1995.0,
-      "volume": 2927600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 16832900
     },
     "MEDC": {
       "ticker": "MEDC",
       "yahooTicker": "MEDC.JK",
       "date": "2026-12-10",
-      "open": 1225.0,
-      "high": 1250.0,
-      "low": 1225.0,
-      "close": 1230.0,
-      "volume": 4451700
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 42419100
     },
     "MIKA": {
       "ticker": "MIKA",
       "yahooTicker": "MIKA.JK",
       "date": "2026-12-10",
-      "open": 1410.0,
-      "high": 1415.0,
-      "low": 1400.0,
-      "close": 1400.0,
-      "volume": 99800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 749300
     },
     "MYOR": {
       "ticker": "MYOR",
       "yahooTicker": "MYOR.JK",
       "date": "2026-12-10",
-      "open": 1495.0,
-      "high": 1525.0,
-      "low": 1495.0,
-      "close": 1515.0,
-      "volume": 1241500
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 5819300
     },
     "NCKL": {
       "ticker": "NCKL",
       "yahooTicker": "NCKL.JK",
       "date": "2026-12-10",
-      "open": 690.0,
-      "high": 700.0,
-      "low": 690.0,
-      "close": 690.0,
-      "volume": 823200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 14990500
     },
     "PANI": {
       "ticker": "PANI",
       "yahooTicker": "PANI.JK",
       "date": "2026-12-10",
-      "open": 2690.0,
-      "high": 2700.0,
-      "low": 2570.0,
-      "close": 2570.0,
-      "volume": 2920300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 10313100
     },
     "PGAS": {
       "ticker": "PGAS",
       "yahooTicker": "PGAS.JK",
       "date": "2026-12-10",
-      "open": 1625.0,
-      "high": 1625.0,
-      "low": 1610.0,
-      "close": 1610.0,
-      "volume": 1109400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 14094700
     },
     "PGEO": {
       "ticker": "PGEO",
       "yahooTicker": "PGEO.JK",
       "date": "2026-12-10",
-      "open": 845.0,
-      "high": 855.0,
-      "low": 845.0,
-      "close": 850.0,
-      "volume": 407000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 4957600
     },
     "PNLF": {
       "ticker": "PNLF",
       "yahooTicker": "PNLF.JK",
       "date": "2026-12-10",
-      "open": 163.0,
-      "high": 164.0,
-      "low": 162.0,
-      "close": 162.0,
-      "volume": 345400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 3741700
     },
     "PTBA": {
       "ticker": "PTBA",
       "yahooTicker": "PTBA.JK",
       "date": "2026-12-10",
-      "open": 3040.0,
-      "high": 3070.0,
-      "low": 3030.0,
-      "close": 3050.0,
-      "volume": 614100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 4749600
     },
     "PTRO": {
       "ticker": "PTRO",
       "yahooTicker": "PTRO.JK",
       "date": "2026-12-10",
-      "open": 2190.0,
-      "high": 2250.0,
-      "low": 2190.0,
-      "close": 2200.0,
-      "volume": 2844500
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 9240000
     },
     "PWON": {
       "ticker": "PWON",
       "yahooTicker": "PWON.JK",
       "date": "2026-12-10",
-      "open": 306.0,
-      "high": 310.0,
-      "low": 306.0,
-      "close": 306.0,
-      "volume": 793800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 12128600
     },
     "RAJA": {
       "ticker": "RAJA",
       "yahooTicker": "RAJA.JK",
       "date": "2026-12-10",
-      "open": 442.0,
-      "high": 456.0,
-      "low": 442.0,
-      "close": 448.0,
-      "volume": 13671900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 70473300
     },
     "RATU": {
       "ticker": "RATU",
       "yahooTicker": "RATU.JK",
       "date": "2026-12-10",
-      "open": 2170.0,
-      "high": 2240.0,
-      "low": 2170.0,
-      "close": 2180.0,
-      "volume": 686300
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 5204400
     },
     "SCMA": {
       "ticker": "SCMA",
       "yahooTicker": "SCMA.JK",
       "date": "2026-12-10",
-      "open": 139.0,
-      "high": 139.0,
-      "low": 136.0,
-      "close": 137.0,
-      "volume": 2415400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 25062700
     },
     "SIDO": {
       "ticker": "SIDO",
       "yahooTicker": "SIDO.JK",
       "date": "2026-12-10",
-      "open": 344.0,
-      "high": 350.0,
-      "low": 344.0,
-      "close": 348.0,
-      "volume": 5897200
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 22596500
     },
     "SMGR": {
       "ticker": "SMGR",
       "yahooTicker": "SMGR.JK",
       "date": "2026-12-10",
-      "open": 1530.0,
-      "high": 1535.0,
-      "low": 1515.0,
-      "close": 1515.0,
-      "volume": 981600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 4611300
     },
     "SMRA": {
       "ticker": "SMRA",
       "yahooTicker": "SMRA.JK",
       "date": "2026-12-10",
-      "open": 258.0,
-      "high": 260.0,
-      "low": 254.0,
-      "close": 256.0,
-      "volume": 1169400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 6472500
     },
     "TAPG": {
       "ticker": "TAPG",
       "yahooTicker": "TAPG.JK",
       "date": "2026-12-10",
-      "open": 1680.0,
-      "high": 1700.0,
-      "low": 1675.0,
-      "close": 1685.0,
-      "volume": 459900
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 5420100
     },
     "TLKM": {
       "ticker": "TLKM",
       "yahooTicker": "TLKM.JK",
       "date": "2026-12-10",
-      "open": 2090.0,
-      "high": 2130.0,
-      "low": 2090.0,
-      "close": 2110.0,
-      "volume": 6238100
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 64054900
     },
     "TOWR": {
       "ticker": "TOWR",
       "yahooTicker": "TOWR.JK",
       "date": "2026-12-10",
-      "open": 362.0,
-      "high": 368.0,
-      "low": 362.0,
-      "close": 364.0,
-      "volume": 578800
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 8678300
     },
     "TPIA": {
       "ticker": "TPIA",
       "yahooTicker": "TPIA.JK",
       "date": "2026-12-10",
-      "open": 1225.0,
-      "high": 1240.0,
-      "low": 1220.0,
-      "close": 1225.0,
-      "volume": 9709400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 55467900
     },
     "UNTR": {
       "ticker": "UNTR",
       "yahooTicker": "UNTR.JK",
       "date": "2026-12-10",
-      "open": 25225.0,
-      "high": 25400.0,
-      "low": 25200.0,
-      "close": 25250.0,
-      "volume": 137600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 2035000
     },
     "UNVR": {
       "ticker": "UNVR",
       "yahooTicker": "UNVR.JK",
       "date": "2026-12-10",
-      "open": 1585.0,
-      "high": 1595.0,
-      "low": 1575.0,
-      "close": 1590.0,
-      "volume": 735000
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 9277200
     },
     "WIFI": {
       "ticker": "WIFI",
       "yahooTicker": "WIFI.JK",
       "date": "2026-12-10",
-      "open": 805.0,
-      "high": 825.0,
-      "low": 795.0,
-      "close": 800.0,
-      "volume": 4693400
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 27406600
     }
   }
 }
