@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13 04:02:18",
+  "generatedAt": "2026-12-13 20:09:14",
   "warrantFilteredDate": "2026-09-22",
-  "ohlcFetchedAt": "2026-12-13 04:02:18",
+  "ohlcFetchedAt": "2026-12-13 20:09:14",
   "pricesFetchedAt": "2026-11-20T19:44:19.188630",
   "totalWarrants": 571,
   "withOHLC": 571,
@@ -973,16 +973,16 @@
       "TimetoLastTradingDate": 27,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -169.97,
+        "intrinsicValue": -180.71,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -37.77,
+        "moneynessPercent": -40.16,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 5.5892
       },
@@ -1260,16 +1260,16 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -179.38,
+        "intrinsicValue": -186.88,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -47.83,
+        "moneynessPercent": -49.83,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 8.0
       },
@@ -1916,16 +1916,16 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -383.0,
+        "intrinsicValue": -395.0,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -55.03,
+        "moneynessPercent": -56.75,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 5.0
       },
@@ -6344,16 +6344,16 @@
       "TimetoLastTradingDate": 91,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -106.83,
+        "intrinsicValue": -116.83,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -29.06,
+        "moneynessPercent": -31.78,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 6.0
       },
@@ -9337,16 +9337,16 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -57.33,
+        "intrinsicValue": -65.33,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -21.55,
+        "moneynessPercent": -24.56,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 7.5
       },
@@ -13560,16 +13560,16 @@
       "TimetoLastTradingDate": 92,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -79.38,
+        "intrinsicValue": -86.88,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -28.86,
+        "moneynessPercent": -31.59,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 8.0
       },
@@ -17783,16 +17783,16 @@
       "TimetoLastTradingDate": 217,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -58.5,
+        "intrinsicValue": -64.5,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -27.21,
+        "moneynessPercent": -30.0,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 10.0
       },
@@ -21555,16 +21555,16 @@
       "TimetoLastTradingDate": 276,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -36.25,
+        "intrinsicValue": -41.25,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -21.75,
+        "moneynessPercent": -24.75,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 12.0
       },
@@ -23113,16 +23113,16 @@
       "TimetoLastTradingDate": 182,
       "UnderlyingOHLC": {
         "date": "2026-12-11",
-        "open": 1600.0,
-        "high": 1600.0,
-        "low": 1560.0,
-        "close": 1565.0,
+        "open": 1538.66,
+        "high": 1538.66,
+        "low": 1500.19,
+        "close": 1505.0,
         "volume": 27189600
       },
       "WarrantMetrics": {
-        "intrinsicValue": -57.92,
+        "intrinsicValue": -62.92,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -30.75,
+        "moneynessPercent": -33.41,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 12.0
       },
