@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15 09:41:03",
+  "generatedAt": "2026-12-16 01:26:51",
   "warrantFilteredDate": "2026-09-22",
-  "ohlcFetchedAt": "2026-12-15 09:41:03",
+  "ohlcFetchedAt": "2026-12-16 01:26:51",
   "pricesFetchedAt": "2026-11-20T19:44:19.188630",
   "totalWarrants": 571,
   "withOHLC": 571,
@@ -4872,7 +4872,7 @@
         "high": 24.0,
         "low": 23.0,
         "close": 23.0,
-        "volume": 1365025904
+        "volume": 5659993200
       },
       "WarrantMetrics": {
         "intrinsicValue": -32.0,
@@ -6266,7 +6266,7 @@
         "high": 24.0,
         "low": 23.0,
         "close": 23.0,
-        "volume": 1365025904
+        "volume": 5659993200
       },
       "WarrantMetrics": {
         "intrinsicValue": -31.33,
@@ -13687,7 +13687,7 @@
         "high": 24.0,
         "low": 23.0,
         "close": 23.0,
-        "volume": 1365025904
+        "volume": 5659993200
       },
       "WarrantMetrics": {
         "intrinsicValue": -42.0,
@@ -17295,7 +17295,7 @@
         "high": 24.0,
         "low": 23.0,
         "close": 23.0,
-        "volume": 1365025904
+        "volume": 5659993200
       },
       "WarrantMetrics": {
         "intrinsicValue": -28.0,
