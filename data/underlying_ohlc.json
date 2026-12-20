@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20 11:00:10",
+  "fetchedAt": "2026-12-20 17:00:09",
   "totalTickers": 87,
   "successCount": 87,
   "failCount": 0,
@@ -668,10 +668,10 @@
       "ticker": "NCKL",
       "yahooTicker": "NCKL.JK",
       "date": "2026-12-18",
-      "open": 700.0,
-      "high": 705.0,
-      "low": 685.0,
-      "close": 685.0,
+      "open": 670.01,
+      "high": 674.79,
+      "low": 655.65,
+      "close": 655.65,
       "volume": 49478200
     },
     "PANI": {

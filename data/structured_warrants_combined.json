@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20 11:00:10",
+  "generatedAt": "2026-12-20 17:00:09",
   "warrantFilteredDate": "2026-09-22",
-  "ohlcFetchedAt": "2026-12-20 11:00:10",
+  "ohlcFetchedAt": "2026-12-20 17:00:09",
   "pricesFetchedAt": "2026-11-20T19:44:19.188630",
   "totalWarrants": 571,
   "withOHLC": 571,
@@ -8025,16 +8025,16 @@
       "TimetoLastTradingDate": 154,
       "UnderlyingOHLC": {
         "date": "2026-12-18",
-        "open": 700.0,
-        "high": 705.0,
-        "low": 685.0,
-        "close": 685.0,
+        "open": 670.01,
+        "high": 674.79,
+        "low": 655.65,
+        "close": 655.65,
         "volume": 49478200
       },
       "WarrantMetrics": {
-        "intrinsicValue": -59.85,
+        "intrinsicValue": -63.73,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -39.81,
+        "moneynessPercent": -42.39,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 7.5686
       },
@@ -22826,16 +22826,16 @@
       "TimetoLastTradingDate": 182,
       "UnderlyingOHLC": {
         "date": "2026-12-18",
-        "open": 700.0,
-        "high": 705.0,
-        "low": 685.0,
-        "close": 685.0,
+        "open": 670.01,
+        "high": 674.79,
+        "low": 655.65,
+        "close": 655.65,
         "volume": 49478200
       },
       "WarrantMetrics": {
-        "intrinsicValue": -60.5,
+        "intrinsicValue": -63.44,
         "intrinsicValueAdjusted": 0,
-        "moneynessPercent": -46.9,
+        "moneynessPercent": -49.17,
         "isInTheMoney": false,
         "exerciseRatioNumeric": 10.0
       },
