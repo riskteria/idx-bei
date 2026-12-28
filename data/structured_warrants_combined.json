@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28 14:41:14",
+  "generatedAt": "2026-12-28 22:06:39",
   "warrantFilteredDate": "2026-09-22",
-  "ohlcFetchedAt": "2026-12-28 14:41:14",
+  "ohlcFetchedAt": "2026-12-28 22:06:39",
   "pricesFetchedAt": "2026-11-20T19:44:19.188630",
   "totalWarrants": 571,
   "withOHLC": 571,
@@ -75,7 +75,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": 0.0,
@@ -116,7 +116,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": 2725.0,
@@ -157,7 +157,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": 270.0,
@@ -194,11 +194,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": 410.0,
@@ -280,7 +280,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": 380.0,
@@ -362,7 +362,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -495.64,
@@ -403,7 +403,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -292.67,
@@ -440,11 +440,11 @@
       "TimetoLastTradingDate": 321,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -271.1,
@@ -485,7 +485,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -290.0,
@@ -563,11 +563,11 @@
       "TimetoLastTradingDate": 7,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2790.0,
+        "open": 2800.0,
         "high": 2850.0,
         "low": 2780.0,
         "close": 2780.0,
-        "volume": 1679800
+        "volume": 1675100
       },
       "WarrantMetrics": {
         "intrinsicValue": -57.24,
@@ -608,7 +608,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -275.0,
@@ -690,7 +690,7 @@
         "high": 330.0,
         "low": 320.0,
         "close": 320.0,
-        "volume": 6471100
+        "volume": 6433500
       },
       "WarrantMetrics": {
         "intrinsicValue": -128.39,
@@ -809,11 +809,11 @@
       "TimetoLastTradingDate": 27,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -248.57,
@@ -895,7 +895,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -191.67,
@@ -1018,7 +1018,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -370.0,
@@ -1055,11 +1055,11 @@
       "TimetoLastTradingDate": 27,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": 5.0,
@@ -1301,11 +1301,11 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -2.86,
@@ -1592,7 +1592,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -75.83,
@@ -1633,7 +1633,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -10.0,
@@ -1834,11 +1834,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -568.0,
@@ -2207,7 +2207,7 @@
         "high": 525.0,
         "low": 492.0,
         "close": 496.0,
-        "volume": 11059000
+        "volume": 11022400
       },
       "WarrantMetrics": {
         "intrinsicValue": -73.6,
@@ -2412,7 +2412,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -44.17,
@@ -2449,11 +2449,11 @@
       "TimetoLastTradingDate": 35,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -121.75,
@@ -2490,11 +2490,11 @@
       "TimetoLastTradingDate": 35,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -95.67,
@@ -3027,7 +3027,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -175.5,
@@ -3232,7 +3232,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -117.5,
@@ -3269,11 +3269,11 @@
       "TimetoLastTradingDate": 64,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -87.65,
@@ -3314,7 +3314,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -95.62,
@@ -3396,7 +3396,7 @@
         "high": 1105.0,
         "low": 1080.0,
         "close": 1090.0,
-        "volume": 3770900
+        "volume": 3687700
       },
       "WarrantMetrics": {
         "intrinsicValue": -20.0,
@@ -3556,11 +3556,11 @@
       "TimetoLastTradingDate": 64,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -130.0,
@@ -3601,7 +3601,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -131.0,
@@ -3638,11 +3638,11 @@
       "TimetoLastTradingDate": 64,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2700.0,
+        "open": 2690.0,
         "high": 2790.0,
         "low": 2630.0,
         "close": 2790.0,
-        "volume": 44830200
+        "volume": 44651900
       },
       "WarrantMetrics": {
         "intrinsicValue": -240.33,
@@ -3806,7 +3806,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -71.12,
@@ -3843,11 +3843,11 @@
       "TimetoLastTradingDate": 52,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -92.76,
@@ -3925,11 +3925,11 @@
       "TimetoLastTradingDate": 52,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -91.52,
@@ -3966,11 +3966,11 @@
       "TimetoLastTradingDate": 52,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2700.0,
+        "open": 2690.0,
         "high": 2790.0,
         "low": 2630.0,
         "close": 2790.0,
-        "volume": 44830200
+        "volume": 44651900
       },
       "WarrantMetrics": {
         "intrinsicValue": -154.47,
@@ -4011,7 +4011,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -116.5,
@@ -4048,11 +4048,11 @@
       "TimetoLastTradingDate": 52,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -117.5,
@@ -4831,7 +4831,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -40.45,
@@ -4913,7 +4913,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -88.5,
@@ -5159,7 +5159,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -33.0,
@@ -5200,7 +5200,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -50.0,
@@ -5405,7 +5405,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -64.96,
@@ -5487,7 +5487,7 @@
         "high": 382.0,
         "low": 372.0,
         "close": 376.0,
-        "volume": 8683700
+        "volume": 8666100
       },
       "WarrantMetrics": {
         "intrinsicValue": -102.33,
@@ -5893,11 +5893,11 @@
       "TimetoLastTradingDate": 91,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -278.62,
@@ -6061,7 +6061,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -45.2,
@@ -6389,7 +6389,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -62.17,
@@ -6471,7 +6471,7 @@
         "high": 1105.0,
         "low": 1080.0,
         "close": 1090.0,
-        "volume": 3770900
+        "volume": 3687700
       },
       "WarrantMetrics": {
         "intrinsicValue": -30.86,
@@ -6963,7 +6963,7 @@
         "high": 525.0,
         "low": 492.0,
         "close": 496.0,
-        "volume": 11059000
+        "volume": 11022400
       },
       "WarrantMetrics": {
         "intrinsicValue": -81.08,
@@ -7041,11 +7041,11 @@
       "TimetoLastTradingDate": 126,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -65.11,
@@ -7082,11 +7082,11 @@
       "TimetoLastTradingDate": 126,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2700.0,
+        "open": 2690.0,
         "high": 2790.0,
         "low": 2630.0,
         "close": 2790.0,
-        "volume": 44830200
+        "volume": 44651900
       },
       "WarrantMetrics": {
         "intrinsicValue": -61.5,
@@ -7168,7 +7168,7 @@
         "high": 5875.0,
         "low": 5650.0,
         "close": 5800.0,
-        "volume": 1433500
+        "volume": 1430600
       },
       "WarrantMetrics": {
         "intrinsicValue": -4.0,
@@ -7291,7 +7291,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": 6.79,
@@ -7451,11 +7451,11 @@
       "TimetoLastTradingDate": 7,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -15.0,
@@ -7578,7 +7578,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -2.0,
@@ -7615,11 +7615,11 @@
       "TimetoLastTradingDate": 182,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -14.8,
@@ -7660,7 +7660,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -3.14,
@@ -7742,7 +7742,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -4.71,
@@ -7943,11 +7943,11 @@
       "TimetoLastTradingDate": 154,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -19.69,
@@ -8066,11 +8066,11 @@
       "TimetoLastTradingDate": 154,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -26.96,
@@ -8107,11 +8107,11 @@
       "TimetoLastTradingDate": 154,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -62.4,
@@ -8275,7 +8275,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -56.67,
@@ -8603,7 +8603,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -33.95,
@@ -8849,7 +8849,7 @@
         "high": 5875.0,
         "low": 5650.0,
         "close": 5800.0,
-        "volume": 1433500
+        "volume": 1430600
       },
       "WarrantMetrics": {
         "intrinsicValue": 5.27,
@@ -8972,7 +8972,7 @@
         "high": 382.0,
         "low": 372.0,
         "close": 376.0,
-        "volume": 8683700
+        "volume": 8666100
       },
       "WarrantMetrics": {
         "intrinsicValue": -68.67,
@@ -9013,7 +9013,7 @@
         "high": 525.0,
         "low": 492.0,
         "close": 496.0,
-        "volume": 11059000
+        "volume": 11022400
       },
       "WarrantMetrics": {
         "intrinsicValue": -95.2,
@@ -9382,7 +9382,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -0.62,
@@ -9464,7 +9464,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -85.0,
@@ -9501,11 +9501,11 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -45.0,
@@ -9546,7 +9546,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -97.6,
@@ -9587,7 +9587,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -94.38,
@@ -9669,7 +9669,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -23.12,
@@ -9706,11 +9706,11 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -44.0,
@@ -9792,7 +9792,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -30.0,
@@ -9915,7 +9915,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -62.5,
@@ -9952,11 +9952,11 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -86.0,
@@ -9993,11 +9993,11 @@
       "TimetoLastTradingDate": 3,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -76.5,
@@ -10161,7 +10161,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -21.76,
@@ -10243,7 +10243,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -61.5,
@@ -10325,7 +10325,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -25.0,
@@ -10530,7 +10530,7 @@
         "high": 382.0,
         "low": 372.0,
         "close": 376.0,
-        "volume": 8683700
+        "volume": 8666100
       },
       "WarrantMetrics": {
         "intrinsicValue": -53.43,
@@ -10690,11 +10690,11 @@
       "TimetoLastTradingDate": 185,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -82.0,
@@ -10772,11 +10772,11 @@
       "TimetoLastTradingDate": 185,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 33.0,
+        "open": 32.0,
         "high": 34.0,
         "low": 31.0,
         "close": 31.0,
-        "volume": 184056200
+        "volume": 182671400
       },
       "WarrantMetrics": {
         "intrinsicValue": -20.0,
@@ -11227,7 +11227,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -70.0,
@@ -11268,7 +11268,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": 15.71,
@@ -11309,7 +11309,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -16.67,
@@ -11428,11 +11428,11 @@
       "TimetoLastTradingDate": 7,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 33.0,
+        "open": 32.0,
         "high": 34.0,
         "low": 31.0,
         "close": 31.0,
-        "volume": 184056200
+        "volume": 182671400
       },
       "WarrantMetrics": {
         "intrinsicValue": -52.67,
@@ -12006,7 +12006,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -36.0,
@@ -12125,11 +12125,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -152.8,
@@ -12248,11 +12248,11 @@
       "TimetoLastTradingDate": 92,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -108.0,
@@ -12703,7 +12703,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -91.5,
@@ -12781,11 +12781,11 @@
       "TimetoLastTradingDate": 92,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -191.5,
@@ -12949,7 +12949,7 @@
         "high": 525.0,
         "low": 492.0,
         "close": 496.0,
-        "volume": 11059000
+        "volume": 11022400
       },
       "WarrantMetrics": {
         "intrinsicValue": -164.0,
@@ -12986,11 +12986,11 @@
       "TimetoLastTradingDate": 92,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -115.33,
@@ -13072,7 +13072,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -38.12,
@@ -13113,7 +13113,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -28.0,
@@ -13150,11 +13150,11 @@
       "TimetoLastTradingDate": 35,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -164.5,
@@ -13191,11 +13191,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -55.0,
@@ -13441,7 +13441,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -217.0,
@@ -13892,7 +13892,7 @@
         "high": 5875.0,
         "low": 5650.0,
         "close": 5800.0,
-        "volume": 1433500
+        "volume": 1430600
       },
       "WarrantMetrics": {
         "intrinsicValue": 14.0,
@@ -13974,7 +13974,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -46.25,
@@ -14015,7 +14015,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -76.67,
@@ -14097,7 +14097,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -93.12,
@@ -14179,7 +14179,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -20.71,
@@ -14216,11 +14216,11 @@
       "TimetoLastTradingDate": 35,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -87.33,
@@ -14257,11 +14257,11 @@
       "TimetoLastTradingDate": 92,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -110.0,
@@ -14302,7 +14302,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -82.0,
@@ -14462,11 +14462,11 @@
       "TimetoLastTradingDate": 57,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -191.67,
@@ -14507,7 +14507,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -341.67,
@@ -14585,11 +14585,11 @@
       "TimetoLastTradingDate": 57,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -367.0,
@@ -14913,11 +14913,11 @@
       "TimetoLastTradingDate": 57,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -108.67,
@@ -14954,11 +14954,11 @@
       "TimetoLastTradingDate": 57,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -214.67,
@@ -15368,7 +15368,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -74.5,
@@ -15409,7 +15409,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -3.44,
@@ -15450,7 +15450,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -106.4,
@@ -15610,11 +15610,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -47.1,
@@ -15655,7 +15655,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -9.52,
@@ -15733,11 +15733,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 33.0,
+        "open": 32.0,
         "high": 34.0,
         "low": 31.0,
         "close": 31.0,
-        "volume": 184056200
+        "volume": 182671400
       },
       "WarrantMetrics": {
         "intrinsicValue": -42.5,
@@ -15774,11 +15774,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -56.8,
@@ -15856,11 +15856,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -27.18,
@@ -15897,11 +15897,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -67.0,
@@ -16020,11 +16020,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -64.5,
@@ -16061,11 +16061,11 @@
       "TimetoLastTradingDate": 156,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -33.6,
@@ -16270,7 +16270,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -86.4,
@@ -16598,7 +16598,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -85.07,
@@ -16803,7 +16803,7 @@
         "high": 5875.0,
         "low": 5650.0,
         "close": 5800.0,
-        "volume": 1433500
+        "volume": 1430600
       },
       "WarrantMetrics": {
         "intrinsicValue": 47.83,
@@ -16922,11 +16922,11 @@
       "TimetoLastTradingDate": 118,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -179.29,
@@ -17127,11 +17127,11 @@
       "TimetoLastTradingDate": 118,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -270.71,
@@ -17209,11 +17209,11 @@
       "TimetoLastTradingDate": 118,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -66.36,
@@ -17664,7 +17664,7 @@
         "high": 5875.0,
         "low": 5650.0,
         "close": 5800.0,
-        "volume": 1433500
+        "volume": 1430600
       },
       "WarrantMetrics": {
         "intrinsicValue": 20.0,
@@ -17828,7 +17828,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -71.67,
@@ -17869,7 +17869,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": -1.88,
@@ -17988,11 +17988,11 @@
       "TimetoLastTradingDate": 217,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -101.25,
@@ -18152,11 +18152,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -62.0,
@@ -18320,7 +18320,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -15.0,
@@ -18361,7 +18361,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -150.0,
@@ -18402,7 +18402,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -55.5,
@@ -18439,11 +18439,11 @@
       "TimetoLastTradingDate": 210,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -60.0,
@@ -18484,7 +18484,7 @@
         "high": 525.0,
         "low": 492.0,
         "close": 496.0,
-        "volume": 11059000
+        "volume": 11022400
       },
       "WarrantMetrics": {
         "intrinsicValue": -84.92,
@@ -18525,7 +18525,7 @@
         "high": 5675.0,
         "low": 5600.0,
         "close": 5675.0,
-        "volume": 15386400
+        "volume": 15236000
       },
       "WarrantMetrics": {
         "intrinsicValue": 8.33,
@@ -18890,11 +18890,11 @@
       "TimetoLastTradingDate": 210,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -72.67,
@@ -18935,7 +18935,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -83.75,
@@ -18976,7 +18976,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -46.25,
@@ -19017,7 +19017,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -8.83,
@@ -19054,11 +19054,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3290.0,
+        "open": 3300.0,
         "high": 3310.0,
         "low": 3250.0,
         "close": 3260.0,
-        "volume": 27187900
+        "volume": 26988700
       },
       "WarrantMetrics": {
         "intrinsicValue": -24.0,
@@ -19099,7 +19099,7 @@
         "high": 3980.0,
         "low": 3940.0,
         "close": 3970.0,
-        "volume": 57350000
+        "volume": 56418800
       },
       "WarrantMetrics": {
         "intrinsicValue": -26.91,
@@ -19136,11 +19136,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -164.38,
@@ -19181,7 +19181,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -450.0,
@@ -19505,11 +19505,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -87.8,
@@ -19550,7 +19550,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -2.86,
@@ -19587,11 +19587,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -56.5,
@@ -19915,11 +19915,11 @@
       "TimetoLastTradingDate": 246,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -47.67,
@@ -20288,7 +20288,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -42.5,
@@ -20366,11 +20366,11 @@
       "TimetoLastTradingDate": 246,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -47.5,
@@ -20448,11 +20448,11 @@
       "TimetoLastTradingDate": 246,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 33.0,
+        "open": 32.0,
         "high": 34.0,
         "low": 31.0,
         "close": 31.0,
-        "volume": 184056200
+        "volume": 182671400
       },
       "WarrantMetrics": {
         "intrinsicValue": -27.0,
@@ -20530,11 +20530,11 @@
       "TimetoLastTradingDate": 62,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 3560.0,
+        "open": 3570.0,
         "high": 3580.0,
         "low": 3530.0,
         "close": 3570.0,
-        "volume": 12044200
+        "volume": 11821900
       },
       "WarrantMetrics": {
         "intrinsicValue": -51.78,
@@ -20616,7 +20616,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -22.22,
@@ -20698,7 +20698,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -50.36,
@@ -21067,7 +21067,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -76.67,
@@ -21190,7 +21190,7 @@
         "high": 910.0,
         "low": 890.0,
         "close": 895.0,
-        "volume": 5438100
+        "volume": 5390600
       },
       "WarrantMetrics": {
         "intrinsicValue": -70.5,
@@ -21231,7 +21231,7 @@
         "high": 6025.0,
         "low": 5950.0,
         "close": 6000.0,
-        "volume": 84861700
+        "volume": 82837400
       },
       "WarrantMetrics": {
         "intrinsicValue": -90.4,
@@ -21354,7 +21354,7 @@
         "high": 378.0,
         "low": 364.0,
         "close": 370.0,
-        "volume": 14593600
+        "volume": 14359200
       },
       "WarrantMetrics": {
         "intrinsicValue": -43.33,
@@ -21432,11 +21432,11 @@
       "TimetoLastTradingDate": 276,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -56.0,
@@ -21723,7 +21723,7 @@
         "high": 740.0,
         "low": 720.0,
         "close": 735.0,
-        "volume": 2832300
+        "volume": 2803700
       },
       "WarrantMetrics": {
         "intrinsicValue": -95.62,
@@ -21846,7 +21846,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -107.73,
@@ -22010,7 +22010,7 @@
         "high": 3010.0,
         "low": 2980.0,
         "close": 2980.0,
-        "volume": 189904100
+        "volume": 186773000
       },
       "WarrantMetrics": {
         "intrinsicValue": -71.76,
@@ -22088,11 +22088,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2530.0,
+        "open": 2540.0,
         "high": 2550.0,
         "low": 2520.0,
         "close": 2550.0,
-        "volume": 17979500
+        "volume": 17713400
       },
       "WarrantMetrics": {
         "intrinsicValue": -126.25,
@@ -22133,7 +22133,7 @@
         "high": 740.0,
         "low": 720.0,
         "close": 735.0,
-        "volume": 2832300
+        "volume": 2803700
       },
       "WarrantMetrics": {
         "intrinsicValue": -44.5,
@@ -22256,7 +22256,7 @@
         "high": 1090.0,
         "low": 1050.0,
         "close": 1055.0,
-        "volume": 11740000
+        "volume": 11646400
       },
       "WarrantMetrics": {
         "intrinsicValue": -72.0,
@@ -22293,11 +22293,11 @@
       "TimetoLastTradingDate": 182,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 33.0,
+        "open": 32.0,
         "high": 34.0,
         "low": 31.0,
         "close": 31.0,
-        "volume": 184056200
+        "volume": 182671400
       },
       "WarrantMetrics": {
         "intrinsicValue": -32.5,
@@ -22334,11 +22334,11 @@
       "TimetoLastTradingDate": 182,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 234.0,
+        "open": 236.0,
         "high": 236.0,
         "low": 224.0,
         "close": 226.0,
-        "volume": 488193100
+        "volume": 485915200
       },
       "WarrantMetrics": {
         "intrinsicValue": -69.5,
@@ -23154,11 +23154,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 2370.0,
+        "open": 2380.0,
         "high": 2410.0,
         "low": 2370.0,
         "close": 2380.0,
-        "volume": 18843000
+        "volume": 18523200
       },
       "WarrantMetrics": {
         "intrinsicValue": -42.17,
@@ -23199,7 +23199,7 @@
         "high": 9175.0,
         "low": 9050.0,
         "close": 9075.0,
-        "volume": 4068500
+        "volume": 4026700
       },
       "WarrantMetrics": {
         "intrinsicValue": -122.78,
@@ -23240,7 +23240,7 @@
         "high": 1035.0,
         "low": 1020.0,
         "close": 1025.0,
-        "volume": 13525600
+        "volume": 13380400
       },
       "WarrantMetrics": {
         "intrinsicValue": -117.5,
@@ -23281,7 +23281,7 @@
         "high": 1220.0,
         "low": 1200.0,
         "close": 1220.0,
-        "volume": 8524900
+        "volume": 8488900
       },
       "WarrantMetrics": {
         "intrinsicValue": -40.67,
@@ -23363,7 +23363,7 @@
         "high": 382.0,
         "low": 372.0,
         "close": 376.0,
-        "volume": 8683700
+        "volume": 8666100
       },
       "WarrantMetrics": {
         "intrinsicValue": -60.5,
@@ -23400,11 +23400,11 @@
       "TimetoLastTradingDate": 85,
       "UnderlyingOHLC": {
         "date": "2026-12-28",
-        "open": 670.0,
+        "open": 675.0,
         "high": 680.0,
         "low": 635.0,
         "close": 665.0,
-        "volume": 262556000
+        "volume": 261518300
       },
       "WarrantMetrics": {
         "intrinsicValue": -109.0,

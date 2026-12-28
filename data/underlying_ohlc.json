@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28 14:41:14",
+  "fetchedAt": "2026-12-28 22:06:39",
   "totalTickers": 87,
   "successCount": 87,
   "failCount": 0,
@@ -12,7 +12,7 @@
       "high": 9175.0,
       "low": 9050.0,
       "close": 9075.0,
-      "volume": 4068500
+      "volume": 4026700
     },
     "ACES": {
       "ticker": "ACES",
@@ -22,7 +22,7 @@
       "high": 378.0,
       "low": 364.0,
       "close": 370.0,
-      "volume": 14593600
+      "volume": 14359200
     },
     "ADMR": {
       "ticker": "ADMR",
@@ -32,17 +32,17 @@
       "high": 1035.0,
       "low": 1020.0,
       "close": 1025.0,
-      "volume": 13525600
+      "volume": 13380400
     },
     "ADRO": {
       "ticker": "ADRO",
       "yahooTicker": "ADRO.JK",
       "date": "2026-12-28",
-      "open": 2370.0,
+      "open": 2380.0,
       "high": 2410.0,
       "low": 2370.0,
       "close": 2380.0,
-      "volume": 18843000
+      "volume": 18523200
     },
     "AKRA": {
       "ticker": "AKRA",
@@ -52,17 +52,17 @@
       "high": 1220.0,
       "low": 1200.0,
       "close": 1220.0,
-      "volume": 8524900
+      "volume": 8488900
     },
     "AMMN": {
       "ticker": "AMMN",
       "yahooTicker": "AMMN.JK",
       "date": "2026-12-28",
-      "open": 3560.0,
+      "open": 3570.0,
       "high": 3580.0,
       "low": 3530.0,
       "close": 3570.0,
-      "volume": 12044200
+      "volume": 11821900
     },
     "AMRT": {
       "ticker": "AMRT",
@@ -72,17 +72,17 @@
       "high": 1090.0,
       "low": 1050.0,
       "close": 1055.0,
-      "volume": 11740000
+      "volume": 11646400
     },
     "ANTM": {
       "ticker": "ANTM",
       "yahooTicker": "ANTM.JK",
       "date": "2026-12-28",
-      "open": 2530.0,
+      "open": 2540.0,
       "high": 2550.0,
       "low": 2520.0,
       "close": 2550.0,
-      "volume": 17979500
+      "volume": 17713400
     },
     "ARTO": {
       "ticker": "ARTO",
@@ -92,7 +92,7 @@
       "high": 525.0,
       "low": 492.0,
       "close": 496.0,
-      "volume": 11059000
+      "volume": 11022400
     },
     "ASII": {
       "ticker": "ASII",
@@ -102,17 +102,17 @@
       "high": 5675.0,
       "low": 5600.0,
       "close": 5675.0,
-      "volume": 15386400
+      "volume": 15236000
     },
     "AUTO": {
       "ticker": "AUTO",
       "yahooTicker": "AUTO.JK",
       "date": "2026-12-28",
-      "open": 2790.0,
+      "open": 2800.0,
       "high": 2850.0,
       "low": 2780.0,
       "close": 2780.0,
-      "volume": 1679800
+      "volume": 1675100
     },
     "AVIA": {
       "ticker": "AVIA",
@@ -122,7 +122,7 @@
       "high": 330.0,
       "low": 320.0,
       "close": 320.0,
-      "volume": 6471100
+      "volume": 6433500
     },
     "BBCA": {
       "ticker": "BBCA",
@@ -132,17 +132,17 @@
       "high": 6025.0,
       "low": 5950.0,
       "close": 6000.0,
-      "volume": 84861700
+      "volume": 82837400
     },
     "BBNI": {
       "ticker": "BBNI",
       "yahooTicker": "BBNI.JK",
       "date": "2026-12-28",
-      "open": 3290.0,
+      "open": 3300.0,
       "high": 3310.0,
       "low": 3250.0,
       "close": 3260.0,
-      "volume": 27187900
+      "volume": 26988700
     },
     "BBRI": {
       "ticker": "BBRI",
@@ -152,7 +152,7 @@
       "high": 3010.0,
       "low": 2980.0,
       "close": 2980.0,
-      "volume": 189904100
+      "volume": 186773000
     },
     "BBTN": {
       "ticker": "BBTN",
@@ -162,7 +162,7 @@
       "high": 910.0,
       "low": 890.0,
       "close": 895.0,
-      "volume": 5438100
+      "volume": 5390600
     },
     "BFIN": {
       "ticker": "BFIN",
@@ -172,17 +172,17 @@
       "high": 740.0,
       "low": 720.0,
       "close": 735.0,
-      "volume": 2832300
+      "volume": 2803700
     },
     "BKSL": {
       "ticker": "BKSL",
       "yahooTicker": "BKSL.JK",
       "date": "2026-12-28",
-      "open": 33.0,
+      "open": 32.0,
       "high": 34.0,
       "low": 31.0,
       "close": 31.0,
-      "volume": 184056200
+      "volume": 182671400
     },
     "BMRI": {
       "ticker": "BMRI",
@@ -192,37 +192,37 @@
       "high": 3980.0,
       "low": 3940.0,
       "close": 3970.0,
-      "volume": 57350000
+      "volume": 56418800
     },
     "BREN": {
       "ticker": "BREN",
       "yahooTicker": "BREN.JK",
       "date": "2026-12-28",
-      "open": 2700.0,
+      "open": 2690.0,
       "high": 2790.0,
       "low": 2630.0,
       "close": 2790.0,
-      "volume": 44830200
+      "volume": 44651900
     },
     "BRMS": {
       "ticker": "BRMS",
       "yahooTicker": "BRMS.JK",
       "date": "2026-12-28",
-      "open": 234.0,
+      "open": 236.0,
       "high": 236.0,
       "low": 224.0,
       "close": 226.0,
-      "volume": 488193100
+      "volume": 485915200
     },
     "BRPT": {
       "ticker": "BRPT",
       "yahooTicker": "BRPT.JK",
       "date": "2026-12-28",
-      "open": 670.0,
+      "open": 675.0,
       "high": 680.0,
       "low": 635.0,
       "close": 665.0,
-      "volume": 262556000
+      "volume": 261518300
     },
     "BSDE": {
       "ticker": "BSDE",
@@ -232,7 +232,7 @@
       "high": 382.0,
       "low": 372.0,
       "close": 376.0,
-      "volume": 8683700
+      "volume": 8666100
     },
     "BTPS": {
       "ticker": "BTPS",
@@ -242,7 +242,7 @@
       "high": 1105.0,
       "low": 1080.0,
       "close": 1090.0,
-      "volume": 3770900
+      "volume": 3687700
     },
     "BUKA": {
       "ticker": "BUKA",
@@ -512,7 +512,7 @@
       "high": 5875.0,
       "low": 5650.0,
       "close": 5800.0,
-      "volume": 1433500
+      "volume": 1430600
     },
     "ISAT": {
       "ticker": "ISAT",
